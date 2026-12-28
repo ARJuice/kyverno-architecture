@@ -1,0 +1,3347 @@
+id: dc29e15b-a0f8-4fff-9216-def11d2f5d14
+name: Kyverno Architecture
+schemaVersion: designs.meshery.io/v1beta3
+version: 0.0.19
+components:
+  - id: 0072bf53-7a35-4de1-a724-af20becd8cfb
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: |2
+            Cleanup Controller
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 89.21297
+      opacity: 1
+      padding: 6
+      position:
+        x: 1226.9388884983869
+        y: -427.7273159875913
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 296.85666
+      z-index: 7
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: d32c95d6-b78b-4302-8f74-36d7a59d55b4
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: |2-
+        Background Controller
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 92.81632
+      opacity: 1
+      padding: 6
+      position:
+        x: 1307.6859411691735
+        y: 28.425233070750632
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 304.63687
+      z-index: 8
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: " \n              Admission  Controller"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(38,38,43)
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 91.88398
+      opacity: 1
+      padding: 6
+      position:
+        x: 528.0938189769636
+        y: -417.5771596359168
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 513.8443
+      z-index: 9
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: bfa9be50-441a-427f-af6e-bff8e97e422b
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: "  \n  Cert Renewer"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: dashed
+      border-width: 1
+      data:
+        label: ""
+      height: 76.67067
+      opacity: 1
+      padding: 6
+      position:
+        x: 178.62510833233912
+        y: 22.8250166187961
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 204.50098
+      z-index: 10
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: f00b7fee-95bc-4723-a40d-19497343c541
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: |2-
+             Report Controller
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 81.91404
+      opacity: 1
+      padding: 6
+      position:
+        x: 1249.5786371493105
+        y: -187.1942261759418
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 301.472
+      z-index: 14
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: Similar to a rectangle but with rounded corners, providing a softer, more approachable look. This shape is often used to visually distinguish nodes from standard rectangular nodes, indicating a special status or different type of data.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: "\n       Engine "
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: dashed
+      border-width: 2
+      data:
+        label: ""
+      height: 77.09079
+      opacity: 1
+      padding: 6
+      position:
+        x: 770.3445798258354
+        y: -176.88304204704895
+      primaryColor: rgb(122,132,142)
+      secondaryColor: '#00D3A9'
+      shape: round-rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/roundrectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/roundrectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/roundrectangle-white.svg
+      width: 198.09384
+      z-index: 13
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: RoundRectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 2bf848a2-b909-45c2-9c8a-1dc8f9643a4d
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      animation:
+        type: none
+      background-image: none
+      background-image-opacity: 0.7
+      background-opacity: 0.7
+      body-text: "  \n    Webhook Controller"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "700"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 81.00348
+      opacity: 1
+      padding: 6
+      position:
+        x: 265.9959297636026
+        y: -247.23762516216124
+      primaryColor: rgb(0,180,216)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 324.73196
+      z-index: 35
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: ad7c5140-ef2e-4275-a77a-bf05e7b4ae98
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2
+                     Admission Review
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 40
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 148.87933
+      opacity: 1
+      padding: 6
+      position:
+        x: 627.7055473482244
+        y: -645.521949081996
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 655.5452
+      z-index: 12
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 733f515e-8fad-46ad-8007-3a93b0562645
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Core
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-core
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-opacity: 0
+      body-text: |2-
+            API Requests
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: '#808080'
+      border-style: dashed
+      border-width: 3
+      data:
+        label: ""
+      height: 74.2163
+      opacity: 1
+      padding: 6
+      position:
+        x: -540.8848951148502
+        y: -847.1078122193159
+      primaryColor: '#00B39F'
+      secondaryColor: '#FFDE00'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-core/color/textbox-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/meshery-core/white/textbox-white.svg
+      width: 235.60994
+      z-index: 15
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: TextBox
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 09397239-a650-4613-b269-9d925e4efe1a
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: "       HTTP \n     Handler "
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 76.06896
+      opacity: 1
+      padding: 6
+      position:
+        x: -89.36937639809241
+        y: -844.8766784120426
+      primaryColor: rgb(177,182,184)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 186.42598
+      z-index: 16
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 22db2058-d695-4f87-81bc-6a75c9455a25
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: "       Authn/ \n       Authz"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 76.06896
+      opacity: 1
+      padding: 6
+      position:
+        x: 174.04408822822714
+        y: -844.596623885659
+      primaryColor: rgb(177,182,184)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 186.42598
+      z-index: 17
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: ac0623cc-f017-44ef-b568-305a8fd3168a
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: "      Mutating \n     Admision"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 76.06896
+      opacity: 1
+      padding: 6
+      position:
+        x: 439.59391766114015
+        y: -847.1522749163328
+      primaryColor: rgb(177,182,184)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 186.42598
+      z-index: 18
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 88f0ee99-e010-44a0-903b-e67060db8191
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: |2-
+               Schema
+             Validation
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 76.06896
+      opacity: 1
+      padding: 6
+      position:
+        x: 710.0917543929038
+        y: -850.4791686200704
+      primaryColor: rgb(177,182,184)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 186.42598
+      z-index: 19
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: af86e65a-8076-4a20-a824-5d103820e59d
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.5
+      background-opacity: 0.5
+      body-text: "   Validatiing \n   admission"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 76.06896
+      opacity: 1
+      padding: 6
+      position:
+        x: 1006.0737570139721
+        y: -854.478925412247
+      primaryColor: rgb(177,182,184)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 186.42598
+      z-index: 20
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 1c77253d-a013-4114-a3b2-47eca310e81d
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Flowchart
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-flowchart
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image-opacity: 1
+      background-opacity: 1
+      body-text: "       \n\n\n        etcd"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 30
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(177,182,184)
+      border-width: 0
+      data:
+        label: ""
+      height: 158.09477
+      opacity: 1
+      padding: 6
+      position:
+        x: 1319.9021183706607
+        y: -857.6876338555868
+      primaryColor: transparent
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-flowchart/color/database-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-flowchart/complete/database-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-flowchart/white/database-white.svg
+      width: 177.81374
+      z-index: 21
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Database
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: b22a8983-c168-451a-ae4c-6e1c04444085
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+            Secrets
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 97.7556
+      opacity: 1
+      padding: 6
+      position:
+        x: -190.53715671325924
+        y: -79.14894979394468
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 189.3775
+      z-index: 22
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: e2104627-81fd-41df-bae4-b106dbc1faca
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: "\n    Webhook \n Configuration"
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 144.84381
+      opacity: 1
+      padding: 6
+      position:
+        x: -200.84751478010978
+        y: -242.68907018340752
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 247.85452
+      z-index: 23
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+           Policies
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 97.7556
+      opacity: 1
+      padding: 6
+      position:
+        x: 572.3919983175028
+        y: 331.5848006805615
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 189.3775
+      z-index: 24
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 00a25c49-d02b-48fa-94a1-425da3dc134e
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+          Policy Exceptions
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 97.7556
+      opacity: 1
+      padding: 6
+      position:
+        x: 1036.711785880323
+        y: 289.7135409023797
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 321.95273
+      z-index: 25
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: f3ed1c8b-c0df-44a3-869c-cc479097bf47
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+         Ephemeral
+            Reports
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 179.88133
+      opacity: 1
+      padding: 6
+      position:
+        x: 1922.3841636799934
+        y: -182.12718041897216
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 193.22157
+      z-index: 29
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 7be4a28b-8074-4b39-9b90-7f3465897358
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+          Update
+        Requests
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 179.88133
+      opacity: 1
+      padding: 6
+      position:
+        x: 1742.7526486848406
+        y: 297.6967724830587
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 163.0409
+      z-index: 32
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: ecb1fddb-8c26-414d-9c9c-d64fc2c9c3e6
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+            Policy
+          Reports
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 179.88133
+      opacity: 1
+      padding: 6
+      position:
+        x: 1905.5343709375893
+        y: 69.05214289158619
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 164.75752
+      z-index: 33
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 685d15f7-e34a-446f-891c-d1174f2870b8
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.8
+      background-opacity: 0.8
+      body-text: |2-
+         Cleanup
+         Reports
+      body-text-color: rgb(255,255,255)
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 32
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 3
+      data:
+        label: ""
+      height: 179.88133
+      opacity: 1
+      padding: 6
+      position:
+        x: 1860.6395984128244
+        y: -421.552016313278
+      primaryColor: rgb(235,192,23)
+      secondaryColor: '#00D3A9'
+      shape: polygon
+      shape-polygon-points: -1 0.46 -1 -0.77 0.69 -0.77 0.69 0.46 -1 0.46 -0.85 0.46 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.85 -0.62 0.85 -0.46 1 -0.46 1 0.77 -0.69 0.77 -0.69 0.62 -0.85 0.62 0.85 0.62 0.85 -0.62 0.69 -0.62 0.69 0.46
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/layerdrectengle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/layerdrectengle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/layerdrectengle-white.svg
+      width: 164.75752
+      z-index: 34
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: LayerdRectengle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: 4069f92a-6fd1-46bd-9871-bd5dd52866dd
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: A four-sided shape with straight edges and right-angle corners. It is a versatile shape often used to represent data types like documents, processes, or simple entities.
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-image-opacity: 0.1
+      background-opacity: 0.1
+      body-text: ""
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 12
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: rgb(255,255,255)
+      border-style: solid
+      border-width: 1
+      data:
+        label: ""
+      height: 629.744
+      opacity: 1
+      padding: 6
+      position:
+        x: 782.2624485345806
+        y: -180.2881341785388
+      primaryColor: rgb(255,255,255)
+      secondaryColor: '#00D3A9'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-shapes/color/rectangle-color.svg
+      svgComplete: ui/public/static/img/meshmodels/meshery-shapes/complete/rectangle-complete.svg
+      svgWhite: ui/public/static/img/meshmodels/meshery-shapes/white/rectangle-white.svg
+      width: 1552.0288
+      z-index: 6
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: Rectangle
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+  - id: b9e5307e-58ae-4ff3-88b8-beb3b67bedd2
+    schemaVersion: components.meshery.io/v1beta1
+    version: v1.0.0
+    displayName: ""
+    description: ""
+    format: JSON
+    model: null
+    modelReference:
+      displayName: Meshery Core
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-core
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    styles:
+      background-image: none
+      background-opacity: 0
+      body-text: Kyverno Controllers
+      body-text-color: '#808080'
+      body-text-font-family: Qanelas Soft
+      body-text-font-size: 33
+      body-text-font-weight: "400"
+      body-text-horizontal-align: center
+      body-text-text-decoration: none
+      body-text-vertical-align: center
+      border-color: '#808080'
+      border-style: dashed
+      border-width: 1
+      data:
+        label: ""
+      height: 60
+      opacity: 1
+      padding: 6
+      position:
+        x: 187.73951007787997
+        y: 199.70601929067257
+      primaryColor: '#00B39F'
+      secondaryColor: '#FFDE00'
+      shape: rectangle
+      svgColor: ui/public/static/img/meshmodels/meshery-core/color/textbox-color.svg
+      svgComplete: ""
+      svgWhite: ui/public/static/img/meshmodels/meshery-core/white/textbox-white.svg
+      width: 328.799
+      z-index: 36
+    capabilities: null
+    status: enabled
+    metadata:
+      configurationUISchema: ""
+      genealogy: ""
+      hasInvalidSchema: true
+      instanceDetails: null
+      isAnnotation: true
+      isNamespaced: false
+      published: false
+    configuration: {}
+    component:
+      version: core.meshery.io/v1alpha1
+      kind: TextBox
+      schema: ""
+    created_at: "0001-01-01T00:00:00Z"
+    updated_at: "0001-01-01T00:00:00Z"
+preferences:
+  layers:
+    components:
+      TextBox-meshery-core: true
+      annotations: true
+      nonAnnotations: true
+relationships:
+  - id: e6a33d72-c2f8-412d-a35f-6bcc4b50bd5b
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 09397239-a650-4613-b269-9d925e4efe1a
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 22db2058-d695-4f87-81bc-6a75c9455a25
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: c83404d8-41d7-4ee9-a0d6-393f1dc2cd59
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 22db2058-d695-4f87-81bc-6a75c9455a25
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: ac0623cc-f017-44ef-b568-305a8fd3168a
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: c897564a-63d1-4c80-aec1-508aed63459f
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: ac0623cc-f017-44ef-b568-305a8fd3168a
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 88f0ee99-e010-44a0-903b-e67060db8191
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 30ad0f13-da46-4ca1-9b63-e23f43b5f544
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 88f0ee99-e010-44a0-903b-e67060db8191
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: af86e65a-8076-4a20-a824-5d103820e59d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 5f57515b-0b92-4758-8721-33a4fefaeb21
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 733f515e-8fad-46ad-8007-3a93b0562645
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 09397239-a650-4613-b269-9d925e4efe1a
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: f4990c3c-d874-4972-a9aa-b27cf36026c5
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: af86e65a-8076-4a20-a824-5d103820e59d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 1c77253d-a013-4114-a3b2-47eca310e81d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 2ba1419e-8bcd-49e8-9dc6-e73ea3c84b2f
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: ad7c5140-ef2e-4275-a77a-bf05e7b4ae98
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: af86e65a-8076-4a20-a824-5d103820e59d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 6437a220-d513-4abb-b641-4902b1884130
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: ad7c5140-ef2e-4275-a77a-bf05e7b4ae98
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: ac0623cc-f017-44ef-b568-305a8fd3168a
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: d5d92f6a-9f90-46dd-b935-cc47f53efa93
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: ad7c5140-ef2e-4275-a77a-bf05e7b4ae98
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 77f6fc16-8973-44ba-b16b-44d1d440d375
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: ad7c5140-ef2e-4275-a77a-bf05e7b4ae98
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 0072bf53-7a35-4de1-a724-af20becd8cfb
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: e2f7ccb4-ebe5-4c44-a570-2fde52fe6d4c
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e2104627-81fd-41df-bae4-b106dbc1faca
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 2bf848a2-b909-45c2-9c8a-1dc8f9643a4d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: dff2b622-5032-4237-88be-a54197b9028c
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: b22a8983-c168-451a-ae4c-6e1c04444085
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: bfa9be50-441a-427f-af6e-bff8e97e422b
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: deleted
+    type: non-binding
+    version: ""
+  - id: b2265398-6a57-4131-8a0d-4735ae14c258
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 2bf848a2-b909-45c2-9c8a-1dc8f9643a4d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 3294e365-0256-4e33-8d2c-33e734a1facf
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 6ed583ed-4ba5-4806-a250-b477066747a6
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: b50cbbc6-7cbe-4c4d-b4df-71795b822ae7
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: f00b7fee-95bc-4723-a40d-19497343c541
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 66473748-3018-4453-a15e-c22b7bacc936
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e4fc5dd8-6dfa-4d13-b270-0b6a3f12bef3
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: d32c95d6-b78b-4302-8f74-36d7a59d55b4
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 82254381-0f2d-41fe-9224-cd7e36cb3f35
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 00a25c49-d02b-48fa-94a1-425da3dc134e
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 5f36a75e-ee00-4472-afda-6e0cf1c4edba
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 7be4a28b-8074-4b39-9b90-7f3465897358
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: deleted
+    type: non-binding
+    version: ""
+  - id: 42cf4459-5ec7-4b77-b793-a68a6f1743a4
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 7be4a28b-8074-4b39-9b90-7f3465897358
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: d32c95d6-b78b-4302-8f74-36d7a59d55b4
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 8da3f24f-aa6f-4cc9-89f4-591032f97571
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 7be4a28b-8074-4b39-9b90-7f3465897358
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: c6873764-da79-41c4-833d-f2b5be8190af
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: bfa9be50-441a-427f-af6e-bff8e97e422b
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: b22a8983-c168-451a-ae4c-6e1c04444085
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: deleted
+    type: non-binding
+    version: ""
+  - id: 8d7b9ba0-721e-4b7e-9cde-c47ab084e030
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: bfa9be50-441a-427f-af6e-bff8e97e422b
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: b22a8983-c168-451a-ae4c-6e1c04444085
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 9481c758-b393-4472-8661-84d73392198a
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: b22a8983-c168-451a-ae4c-6e1c04444085
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 2bf848a2-b909-45c2-9c8a-1dc8f9643a4d
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 27e712e2-10f3-4581-b18b-011a9ac1f520
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: f00b7fee-95bc-4723-a40d-19497343c541
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: ecb1fddb-8c26-414d-9c9c-d64fc2c9c3e6
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: e3258409-9ed5-45d7-a4a6-719b200dde68
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: f3ed1c8b-c0df-44a3-869c-cc479097bf47
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: f00b7fee-95bc-4723-a40d-19497343c541
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 389c484f-8b43-4a3f-96f8-225af8234227
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: 685d15f7-e34a-446f-891c-d1174f2870b8
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 0072bf53-7a35-4de1-a724-af20becd8cfb
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: b14e22cf-8859-4bc5-bd83-edbf7101c613
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: d32c95d6-b78b-4302-8f74-36d7a59d55b4
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 14d053e1-b9fe-44f8-a54a-a8f4a84a2426
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: f00b7fee-95bc-4723-a40d-19497343c541
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
+  - id: 6d15f241-cce5-4a4b-8fcf-8cb24356ca12
+    evaluationQuery: null
+    kind: edge
+    metadata:
+      description: ""
+      isAnnotation: false
+      styles:
+        primaryColor: ""
+        svgColor: ""
+        svgWhite: ""
+    model:
+      displayName: Meshery Shapes
+      id: 00000000-0000-0000-0000-000000000000
+      model:
+        version: 0.7.2
+      name: meshery-shapes
+      registrant:
+        kind: meshery
+      version: v1.0.0
+    schemaVersion: ""
+    selectors:
+      - allow:
+          from:
+            - id: e21fa55e-f884-47e6-ad70-2f5d05533e43
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+          to:
+            - id: 6d94c8b7-13a0-4ec1-bafc-6ba89af928a9
+              kind: '*'
+              matchStrategyMatrix: null
+              model:
+                displayName: ""
+                id: 00000000-0000-0000-0000-000000000000
+                model:
+                  version: ""
+                name: '*'
+                registrant:
+                  kind: ""
+                version: ""
+              patch: null
+        deny:
+          from: []
+          to: []
+    subType: annotation
+    status: pending
+    type: non-binding
+    version: ""
